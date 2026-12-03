@@ -13,6 +13,7 @@ networking, broadband & smart home by day, homelab tinkerer by night.
 ### 🚀 Projects
 
 - [wake-on-demand](https://github.com/mikehr03/wake-on-demand) – wakes my sleeping media server via Wake-on-LAN as soon as someone opens Jellyfin
+- [echo-show-ha-kiosk](https://github.com/mikehr03/echo-show-ha-kiosk) – step-by-step guide to turn old Echo Shows and Echo Dots into local Home Assistant panels and voice satellites
 - Contributing to Home Assistant–related projects like [shazam2mqtt](https://github.com/mikehr03/shazam2mqtt)
 
 ### 🌱 Currently
