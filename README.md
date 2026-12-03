@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Mike 👋
 
-<!--
-**Coffeeecan/Coffeeecan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Apprentice **Information Electronics Technician** from Rheine, Germany –
+networking, broadband & smart home by day, homelab tinkerer by night.
 
-Here are some ideas to get you started:
+### 🔧 What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Networking:** UniFi, Omada, Cisco (CCNA in progress)
+- **Homelab:** Unraid, Proxmox VE, Docker / LXC, ZFS, Zoraxy
+- **Smart Home:** Home Assistant, Zigbee2MQTT, MQTT, local voice (Whisper / Piper)
+- **Self-hosting:** Jellyfin, Immich, Paperless-ngx, Nextcloud, AdGuard Home
+
+### 🌱 Currently
+
+- Contributing to Home Assistant–related projects like [shazam2mqtt](https://github.com/Coffeeecan/shazam2mqtt)
+- Building an energy-efficient homelab
+
+### 🧰 Tech stack
+
+![Home Assistant](https://img.shields.io/badge/Home%20Assistant-18BCF2?style=flat&logo=homeassistant&logoColor=white)
+![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat&logo=proxmox&logoColor=white)
+![Unraid](https://img.shields.io/badge/Unraid-F15A2C?style=flat&logo=unraid&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Ubiquiti](https://img.shields.io/badge/UniFi-0559C9?style=flat&logo=ubiquiti&logoColor=white)
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat&logo=mqtt&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
