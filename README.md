@@ -10,9 +10,13 @@ networking, broadband & smart home by day, homelab tinkerer by night.
 - **Smart Home:** Home Assistant, Zigbee2MQTT, MQTT, local voice (Whisper / Piper)
 - **Self-hosting:** Jellyfin, Immich, Paperless-ngx, Nextcloud, AdGuard Home
 
+### 🚀 Projects
+
+- [wake-on-demand](https://github.com/mikehr03/wake-on-demand) – wakes my sleeping media server via Wake-on-LAN as soon as someone opens Jellyfin
+- Contributing to Home Assistant–related projects like [shazam2mqtt](https://github.com/mikehr03/shazam2mqtt)
+
 ### 🌱 Currently
 
-- Contributing to Home Assistant–related projects like [shazam2mqtt](https://github.com/Coffeeecan/shazam2mqtt)
 - Building an energy-efficient homelab
 
 ### 🧰 Tech stack
