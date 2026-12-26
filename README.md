@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="assets/banner.png" alt="mikehr03 – Mike Ehrenberg: networking, homelab and smart home" width="100%">
+
+</div>
+
 # Hi, I'm Mike 👋
 
 Apprentice **Information Electronics Technician** from Rheine, Germany –
@@ -34,3 +40,11 @@ networking, broadband & smart home by day, homelab tinkerer by night.
 ![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat&logo=mqtt&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 
+---
+
+<div align="center">
+
+<img src="assets/me-logo.png" width="40" alt="ME"><br>
+<sub><b>Mike Ehrenberg</b> · <a href="https://github.com/mikehr03">github.com/mikehr03</a></sub>
+
+</div>
