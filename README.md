@@ -7,7 +7,7 @@ networking, broadband & smart home by day, homelab tinkerer by night.
 
 - **Networking:** UniFi, Omada, Cisco (CCNA in progress)
 - **Homelab:** Unraid, Proxmox VE, Docker / LXC, ZFS, Zoraxy
-- **Smart Home:** Home Assistant, Zigbee2MQTT, MQTT, local voice (Whisper / Piper)
+- **Smart Home:** Home Assistant, ESPHome, Zigbee2MQTT, MQTT, local voice (Whisper / Piper)
 - **Self-hosting:** Jellyfin, Immich, Paperless-ngx, Nextcloud, AdGuard Home
 
 ### 🚀 Projects
@@ -15,6 +15,7 @@ networking, broadband & smart home by day, homelab tinkerer by night.
 - [wake-on-demand](https://github.com/mikehr03/wake-on-demand) – wakes my sleeping media server via Wake-on-LAN as soon as someone opens Jellyfin
 - [zoraxy-wake-on-demand](https://github.com/mikehr03/zoraxy-wake-on-demand) – the same as a native Zoraxy plugin, installable from the Zoraxy App Store
 - [echo-show-ha-kiosk](https://github.com/mikehr03/echo-show-ha-kiosk) – step-by-step guide to turn old Echo Shows and Echo Dots into local Home Assistant panels and voice satellites
+- [sensery](https://github.com/mikehr03/sensery) – a small 3D-printed cube that measures air quality and presence for Home Assistant, with a [web flasher](https://mikehr03.github.io/sensery/) for easy setup
 - Contributing to Home Assistant–related projects like [shazam2mqtt](https://github.com/mikehr03/shazam2mqtt)
 
 ### 🌱 Currently
@@ -24,6 +25,7 @@ networking, broadband & smart home by day, homelab tinkerer by night.
 ### 🧰 Tech stack
 
 ![Home Assistant](https://img.shields.io/badge/Home%20Assistant-18BCF2?style=flat&logo=homeassistant&logoColor=white)
+![ESPHome](https://img.shields.io/badge/ESPHome-000000?style=flat&logo=esphome&logoColor=white)
 ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat&logo=proxmox&logoColor=white)
 ![Unraid](https://img.shields.io/badge/Unraid-F15A2C?style=flat&logo=unraid&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
