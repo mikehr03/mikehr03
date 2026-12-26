@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="mikehr03 – Mike Ehrenberg: networking, homelab and smart home" width="100%">
+<img src="assets/banner.png" alt="Mike Ehrenberg: networking, homelab and smart home" width="100%">
 
 </div>
 
